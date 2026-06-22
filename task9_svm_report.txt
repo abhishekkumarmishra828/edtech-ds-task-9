@@ -1,0 +1,64 @@
+Edutech Solution Data Science Internship - Task 9
+==========================================================
+
+Task: Support Vector Machine (SVM) using Iris Dataset
+
+1. Dataset Shape
+Rows: 60
+Columns after encoding: 6
+
+2. Features And Target
+Features: sepal_length, sepal_width, petal_length, petal_width
+Target: species
+
+3. Missing Values
+sepal_length    0
+sepal_width     0
+petal_length    0
+petal_width     0
+species         0
+species_id      0
+
+4. Species Distribution
+species
+setosa        20
+versicolor    20
+virginica     20
+
+5. Train-Test Split
+Training rows: 48
+Testing rows: 12
+Test size: 20%
+Random state: 42
+
+6. SVM Kernels Compared
+kernel  accuracy  macro_precision  macro_recall  macro_f1
+Linear  0.916667         0.952381      0.833333  0.863248
+   RBF  0.916667         0.888889      0.944444  0.903030
+
+7. Linear Kernel Confusion Matrix
+            setosa  versicolor  virginica
+setosa           4           0          0
+versicolor       0           1          1
+virginica        0           0          6
+
+8. RBF Kernel Confusion Matrix
+            setosa  versicolor  virginica
+setosa           4           0          0
+versicolor       0           2          0
+virginica        0           1          5
+
+9. Interpretation
+- Linear SVM tries to separate classes using straight hyperplanes.
+- RBF kernel can create non-linear boundaries by comparing samples in a transformed feature space.
+- Confusion matrices show class-wise correct and incorrect predictions.
+- Iris petal features make the species mostly separable.
+
+10. Output Files
+outputs/svm_model_summary.json
+outputs/kernel_comparison_report.csv
+outputs/kernel_comparison_report.txt
+outputs/svm_predictions_report.csv
+outputs/confusion_matrix_linear.csv
+outputs/confusion_matrix_rbf.csv
+outputs/task9_svm_report.txt

@@ -1,0 +1,158 @@
+{
+  "library": "numpy manual fallback",
+  "linear_kernel": {
+    "kernel": "linear",
+    "training_method": "one-vs-rest hinge-loss gradient updates",
+    "epochs": 2500,
+    "learning_rate": 0.025,
+    "regularization_c": 1.0,
+    "weights": {
+      "setosa": [
+        -0.21364241879381496,
+        0.5523013098823569,
+        -0.6697613419373833,
+        -0.6885187476126244
+      ],
+      "versicolor": [
+        1.3983325667785131,
+        -1.261378643785392,
+        -0.2948525957972916,
+        -1.055691581404721
+      ],
+      "virginica": [
+        -0.48857275160270236,
+        -0.5533033331172555,
+        2.458009042498401,
+        1.4385881506812697
+      ]
+    },
+    "bias": {
+      "setosa": -0.8500000000000004,
+      "versicolor": -0.35,
+      "virginica": -2.7499999999999942
+    }
+  },
+  "rbf_kernel": {
+    "kernel": "rbf",
+    "training_method": "one-vs-rest kernel margin updates",
+    "gamma": 0.7,
+    "epochs": 35,
+    "support_vectors_with_nonzero_alpha": 9
+  },
+  "model_used": "NumPy manual Linear/RBF SVM-style classifier",
+  "dataset": "Iris",
+  "features": [
+    "sepal_length",
+    "sepal_width",
+    "petal_length",
+    "petal_width"
+  ],
+  "target": "species",
+  "class_mapping": {
+    "setosa": 0,
+    "versicolor": 1,
+    "virginica": 2
+  },
+  "train_rows": 48,
+  "test_rows": 12,
+  "scaler": {
+    "mean": {
+      "sepal_length": 5.852083333333333,
+      "sepal_width": 3.0437500000000006,
+      "petal_length": 3.7145833333333336,
+      "petal_width": 1.1708333333333334
+    },
+    "std": {
+      "sepal_length": 0.8075140822645482,
+      "sepal_width": 0.5041107062607049,
+      "petal_length": 1.7551103459295339,
+      "petal_width": 0.747762867194912
+    }
+  },
+  "linear_metrics": {
+    "accuracy": 0.9166666666666666,
+    "macro_precision": 0.9523809523809524,
+    "macro_recall": 0.8333333333333334,
+    "macro_f1": 0.8632478632478632,
+    "per_class": {
+      "setosa": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 4
+      },
+      "versicolor": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1_score": 0.6666666666666666,
+        "support": 2
+      },
+      "virginica": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1_score": 0.923076923076923,
+        "support": 6
+      }
+    },
+    "confusion_matrix": {
+      "setosa": {
+        "setosa": 4,
+        "versicolor": 0,
+        "virginica": 0
+      },
+      "versicolor": {
+        "setosa": 0,
+        "versicolor": 1,
+        "virginica": 0
+      },
+      "virginica": {
+        "setosa": 0,
+        "versicolor": 1,
+        "virginica": 6
+      }
+    }
+  },
+  "rbf_metrics": {
+    "accuracy": 0.9166666666666666,
+    "macro_precision": 0.8888888888888888,
+    "macro_recall": 0.9444444444444445,
+    "macro_f1": 0.903030303030303,
+    "per_class": {
+      "setosa": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 4
+      },
+      "versicolor": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1_score": 0.8,
+        "support": 2
+      },
+      "virginica": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1_score": 0.9090909090909091,
+        "support": 6
+      }
+    },
+    "confusion_matrix": {
+      "setosa": {
+        "setosa": 4,
+        "versicolor": 0,
+        "virginica": 0
+      },
+      "versicolor": {
+        "setosa": 0,
+        "versicolor": 2,
+        "virginica": 1
+      },
+      "virginica": {
+        "setosa": 0,
+        "versicolor": 0,
+        "virginica": 5
+      }
+    }
+  }
+}

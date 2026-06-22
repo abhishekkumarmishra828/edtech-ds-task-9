@@ -1,0 +1,17 @@
+Kernel Comparison Report
+==========================================================
+kernel  accuracy  macro_precision  macro_recall  macro_f1
+Linear  0.916667         0.952381      0.833333  0.863248
+   RBF  0.916667         0.888889      0.944444  0.903030
+
+Linear Confusion Matrix
+            setosa  versicolor  virginica
+setosa           4           0          0
+versicolor       0           1          1
+virginica        0           0          6
+
+RBF Confusion Matrix
+            setosa  versicolor  virginica
+setosa           4           0          0
+versicolor       0           2          0
+virginica        0           1          5
